@@ -1,38 +1,90 @@
-gite clone [URL]
+# 🛠️ Instalação e Configuração do Ambiente Laravel no Windows
 
-CRIAR O AMBIENTE DE DESEMVOLVIMENTO WIN
+---
 
-Baixe a versão 8.5 VS17 x64
+## 📥 Clonar o Repositório
 
-Crie uma pasta dentro do disco local
-EX: C:\php
+```bash
+git clone [URL]
+```
 
-depois vai dentro das variaveis de ambiente e adicione dentro de PATH e salve :
-Pesquise por: variaveis de ambiente 
-                -> Variaveis de ambiente 
-                ->Variaveis do sistema
-                ->clique em Path
-                ->Editar
-                ->Cole a URl do PHP
-                ->Comando PHP --version
+---
 
+## ⚙️ Configurar Ambiente de Desenvolvimento no Windows
 
-INSTALAR O LARAVEL
+### 1️⃣ Instalar o PHP
 
+* Baixe a versão **PHP 8.5 VS17 x64**
+* Crie uma pasta no disco local:
+
+```
+C:\php
+```
+
+### 2️⃣ Configurar Variáveis de Ambiente
+
+1. Pesquise por: **Variáveis de Ambiente**
+2. Abra **Variáveis de Ambiente**
+3. Em **Variáveis do Sistema**, localize e clique em **Path**
+4. Clique em **Editar**
+5. Adicione o caminho do PHP (exemplo):
+
+```
+C:\php
+```
+
+6. Salve e feche
+
+👉 Teste se deu certo:
+
+```bash
+php --version
+```
+
+---
+
+## 🚀 Instalar o Laravel
+
+```bash
 composer global require laravel/installer
+```
 
-.env: 
+---
+
+## 🛢️ Configurar Banco de Dados (.env)
+
+Abra o arquivo `.env` e configure conforme seu banco MySQL:
+
+```
 DB_CONNECTION=mysql
 DB_HOST=localhost
-DB_PORT=porta_do_banco
+DB_PORT=3306
 DB_DATABASE=nome_do_banco
-DB_USERNAME=Usuario_do_banco
-DB_PASSWORD=Senha do banco
+DB_USERNAME=usuario
+DB_PASSWORD=senha
+```
 
-CONECTAR NO BANCO DE DADOS
+---
 
+## 🔗 Conectar ao Banco
+
+Execute as migrations:
+
+```bash
 php artisan migrate
+```
 
-EXECUTAR O PROHETO
+---
 
+## ▶️ Executar o Projeto
+
+```bash
 php artisan serve --port=8081
+```
+
+---
+
+## 🎉 Pronto!
+
+Seu ambiente Laravel está configurado e rodando no Windows.
+
